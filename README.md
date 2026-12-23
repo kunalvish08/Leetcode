@@ -734,4 +734,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/kunalvish08/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/kunalvish08/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
